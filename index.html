@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Hat vs Black Hat Visualizations</title>
+  <link rel="stylesheet" href="shared/common.css" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f4f6f8;
+    }
+
+    .container {
+      text-align: center;
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .button-group a {
+      display: inline-block;
+      margin: 0 10px;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.2s ease;
+    }
+
+    .whitehat-btn {
+      background: #1f77b4;
+      color: white;
+    }
+
+    .blackhat-btn {
+      background: #d62728;
+      color: white;
+    }
+
+    .button-group a:hover {
+      transform: translateY(-2px);
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>White Hat vs Black Hat Visualization Hub</h1>
+    <p>Choose a perspective to explore the same security dataset in two different ways.</p>
+
+    <div class="button-group">
+      <a href="whitehat/whitehat.html" class="whitehat-btn">White Hat View</a>
+      <a href="blackhat/blackhat.html" class="blackhat-btn">Black Hat View</a>
+    </div>
+  </div>
+</body>
+</html>
