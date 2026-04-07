@@ -11,10 +11,6 @@ header {
   color: white;
 }
 
-nav {
-  margin-top: 10px;
-}
-
 nav a {
   text-decoration: none;
   color: white;
@@ -49,4 +45,50 @@ svg {
   pointer-events: none;
   font-size: 14px;
   opacity: 0;
+}
+
+.hat-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background: #111;
+  color: white;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nav-center a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #ccc;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav-center a:hover {
+  color: white;
+}
+
+.nav-center a.active {
+  color: white;
+  border-bottom: 2px solid white;
+}
+
+.nav-right button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #444;
+  color: white;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.nav-right button:hover {
+  background: #666;
 }
