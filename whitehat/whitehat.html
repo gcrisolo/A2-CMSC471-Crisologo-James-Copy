@@ -1,8 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <meta charset="UTF-8"/> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>White Hat Visualization</title>
+
         <link rel="stylesheet" href="../shared/common.css" />
         <link rel="stylesheet" href="whitehat.css" />
+        <script src="https://d3js.org/d3.v7.min.js"></script>
+    </head>
+    <body>
         <nav class="hat-navbar">
             <div class="nav-center">
                 <a href="../whitehat/whitehat.html" id="whiteLink">White Hat</a>
@@ -13,8 +20,46 @@
                 <button id="toggleBtn">Switch Hat</button>
             </div>
         </nav>
-    </head>
-    <body>
+
+        <main class="page">
+            <section class="intro">
+                <h1>Life Expectancy at Birth: Female vs. Male</h1>
+                <p>
+                    This white-hat visualization compares female and male life expectancy at birth
+                    across the top 15 countries with the highest female life expectancy. It uses
+                    each country’s earliest and latest available values to derive additional
+                    measures such as the current gender gap and change over time.
+                </p>
+            </section>
+
+            <section class="summary-grid" id="summaryGrid"></section>
+
+            <section class="chart-card">
+                <div class="chart-meta">
+                    <h2>Top 15 Countries by Female Life Expectancy</h2>
+                    <p id="subtitle">
+                    Same scale for both groups. Countries are sorted by current female value.
+                    Tooltips also show calculated gap and change-over-time measures.
+                    </p>
+                </div>
+
+                <div id="legend"></div>
+                <div id="chart"></div>
+            </section>
+
+            <section class="notes">
+                <h3>Why this is a white-hat design</h3>
+                <ul>
+                    <li>Female and male values use the same axis and the same bar length encoding.</li>
+                    <li>Sexes were assigned universal differentiators of pink and blue.</li>
+                    <li>The transformation is transparent: most recent available year per country.</li>
+                    <li>Countries are sorted consistently and labels are explicit.</li>
+                    <li>No distorted scales, selective truncation, or deceptive annotations are used.</li>
+                </ul>
+                <p><strong>Source:</strong> World Bank Gender Equality Indicators, 1960-2019.</p>
+            </section>
+        </main>
+
         <script src="whitehat.js"></script>
     </body>
 </html>
