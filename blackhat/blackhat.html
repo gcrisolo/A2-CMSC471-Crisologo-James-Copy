@@ -1,8 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <meta charset="UTF-8"/> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>White Hat Visualization</title>
+
         <link rel="stylesheet" href="../shared/common.css" />
         <link rel="stylesheet" href="blackhat.css" />
+        <script src="https://d3js.org/d3.v7.min.js"></script>
+    </head>
+    <body>
         <nav class="hat-navbar">
             <div class="nav-center">
                 <a href="../whitehat/whitehat.html" id="whiteLink">White Hat</a>
@@ -13,8 +20,69 @@
                 <button id="toggleBtn">Switch Hat</button>
             </div>
         </nav>
-    </head>
-    <body>
+
+        <main class="page">
+            <section class="intro">
+                <h1>The Global Collapse of Male Life Expectancy</h1>
+                <h2>⚠️NOTE: THIS BLACKHAT VISUALIZATION DOES NOT REFLECT OUR ACTUAL VIEWS. IT WAS MADE TO SERVE 
+                    AS A "BAD" EXAMPLE. WE FIRMLY REJECT SEXISM AND ALL FORMS OF BIGOTRY.⚠️
+                </h2>
+                <p>
+                    Analyzing international demographic data proves that mens' life expectancy is significantly 
+                    lagging behind womens'. This sample of countries picked from across the world shows how 
+                    men are outlived by women by tremendous margins, showing that more work must be done to 
+                    support global male healthcare. 
+                </p>
+            </section>
+
+            <section class="summary-grid" id="summaryGrid"></section>
+
+            <section class="chart-card">
+                <div class="chart-meta">
+                    <h2>Visualizing Men's Short Lives</h2>
+                    <p id="subtitle">
+                        
+                    See the alarming life expectancy gap between women and men for yourself.
+                    </p>
+                </div>
+
+                <div id="legend"></div>
+                <div id="chart"></div>
+            </section>
+
+            <section class="notes">
+                <h3>Why this is a black-hat design</h3>
+                
+                <ul>
+                    <li>Data was secretly cherry picked to select the 15 countries 
+                        with the most drastic male life expectancy deficits and then 
+                        resorted alphabetically to incorrectly appear as a representative 
+                        global sample. However this is never specified to the viewer so they 
+                        have no way of knowing that.
+                    </li>
+                    <li>x-axis baseline was secretly truncated to start just below the 
+                        lowest value of this sample, rather than at 0, exaggerating 
+                        differences in life expectancy
+                    </li>
+                    <li>Removed x-axis with labels to confuse the reader in terms of scale and hide 
+                        what the lowest starting value is
+                    </li>
+                    <li>Female data was muted to be more lowkey, being made hard to see and gray with 
+                        smaller text to make it fade into the background, while male data and alarming 
+                        statistics were all written in red to promote a fake sense of crisis and urgency.
+                    </li>
+                    <li>Used sensational language like "Visualizing Men's Short Lives" or "MEN DIE..." to try and 
+                        enrage the viewer
+                    </li>
+                    <li>Cherry picked two alarming statistics for the top summary cards to really emphasize to 
+                        the readers that men supposedly live shorter lives 
+                    </li>
+                    <li>Hover tooltips were removed to ensure viewers don't get the full context of the data</li>
+                </ul>
+                <p><strong>Source:</strong> World Bank Gender Equality Indicators, 1960-2019.</p>
+            </section>
+        </main>
+
         <script src="blackhat.js"></script>
     </body>
 </html>

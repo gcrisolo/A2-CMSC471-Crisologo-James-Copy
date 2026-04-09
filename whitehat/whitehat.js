@@ -19,10 +19,10 @@ const maleCol = "average_value_Life expectancy at birth, male (years)";
 const femaleColor = "#F8B7CD";
 const maleColor = "#0671B7";
 
-const margin = { top: 20, right: 180, bottom: 50, left: 300 };
+const margin = { top: 20, right: 180, bottom: 50, left: 250 };
 const width = 1400;
-const barHeight = 28;
-const innerGap = 6;
+const barHeight = 45;
+const innerGap = 5; // larger gap to be more cohesive
 const groupGap = 14;
 
 const tooltip = d3.select("body")
@@ -169,7 +169,8 @@ function drawLegend() {
     const row = legend.append("div").attr("class", "legend-item");
     row.append("div")
       .attr("class", "legend-swatch")
-      .style("background", item.color);
+      .style("background", item.color)
+      .style("border", "2px solid black");
     row.append("span").text(item.label);
   });
 }
@@ -181,7 +182,7 @@ function drawChart(data) {
 
   const svg = d3.select("#chart")
     .append("svg")
-    .attr("viewBox", `0 0 ${width} ${height}`);
+    .attr("viewBox", `0 0 ${width} ${height+50}`);
 
   const x = d3.scaleLinear()
     .domain([0, d3.max(data, d => Math.max(d.femaleLatest, d.maleLatest))])
@@ -200,7 +201,7 @@ function drawChart(data) {
   svg.append("text")
     .attr("class", "axis-label")
     .attr("x", (margin.left + width - margin.right) / 2)
-    .attr("y", height - 12)
+    .attr("y", height - 3)
     .attr("text-anchor", "middle")
     .text("Life expectancy at birth (years)");
 
@@ -216,7 +217,7 @@ function drawChart(data) {
     .attr("x", margin.left - 12)
     .attr("y", barHeight)
     .attr("text-anchor", "end")
-    .text(d => `${d.country} (${d.earliestYear}–${d.latestYear})`);
+    .text(d => d.country);
 
   groups.append("rect")
     .attr("x", x(0))
@@ -224,6 +225,8 @@ function drawChart(data) {
     .attr("width", d => x(d.femaleLatest) - x(0))
     .attr("height", barHeight)
     .attr("fill", femaleColor)
+    .attr("stroke", "black")
+    .attr("stroke-width", 2)
     .on("mousemove", (event, d) => showTooltip(event, d))
     .on("mouseleave", hideTooltip);
 
@@ -233,26 +236,29 @@ function drawChart(data) {
     .attr("width", d => x(d.maleLatest) - x(0))
     .attr("height", barHeight)
     .attr("fill", maleColor)
+    .attr("stroke", "black")
+    .attr("stroke-width", 2)
     .on("mousemove", (event, d) => showTooltip(event, d))
     .on("mouseleave", hideTooltip);
 
   groups.append("text")
     .attr("class", "value-label")
     .attr("x", d => x(d.femaleLatest) + 6)
-    .attr("y", 16)
+    .attr("y", barHeight / 2)
     .text(d => d.femaleLatest.toFixed(1));
 
   groups.append("text")
     .attr("class", "value-label")
     .attr("x", d => x(d.maleLatest) + 6)
-    .attr("y", barHeight + innerGap + 16)
+    .attr("y", barHeight + innerGap + (barHeight / 2))
     .text(d => d.maleLatest.toFixed(1));
 
   groups.append("text")
     .attr("class", "gap-label")
     .attr("x", width - margin.right + 28)
     .attr("y", barHeight + innerGap / 2 + 6)
-    .text(d => `Gap: ${formatSigned(d.latestGap)}`);
+
+    .text(d => `${formatSigned(d.latestGap)} years`);
 }
 
 function showTooltip(event, d) {

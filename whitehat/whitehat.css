@@ -24,7 +24,14 @@ body {
   margin: 0;
   max-width: 900px;
   line-height: 1.5;
-  color: #4b5563;
+  font-size: 1.12rem;
+  color: black;
+}
+
+.chart-meta p {
+  margin: 0 0 14px;
+  color: #4b5563;      
+  font-size: 1.12rem;    
 }
 
 .summary-grid {
@@ -43,14 +50,15 @@ body {
 
 .summary-card h3 {
   margin: 0 0 8px;
-  font-size: 0.95rem;
-  color: #6b7280;
+  font-size: 1.35rem;
+  color: black;
 }
 
 .summary-card p {
   margin: 0;
-  font-size: 1.35rem;
+  font-size: 1.2rem;
   font-weight: 700;
+  color: #3e434e;
 }
 
 .chart-card,
@@ -78,23 +86,27 @@ body {
 }
 
 .axis-label {
-  font-size: 13px;
+  font-size: 1.5rem;
   fill: #374151;
+}
+
+.tick text {
+  font-size: 1.4rem;
 }
 
 .country-label {
-  font-size: 13px;
-  fill: #111827;
+  font-size: 1.2rem;
+  fill: black;
 }
 
 .value-label {
-  font-size: 12px;
-  fill: #374151;
+  font-size: 1.1rem;
+  fill: black;
 }
 
 .gap-label {
-  font-size: 12px;
-  fill: #6b7280;
+  font-size: 1.25rem;
+  fill: #ea729a;
   font-weight: 600;
 }
 

@@ -1,0 +1,201 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8fafc;
+  color: #1f2937;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.intro {
+  margin-bottom: 20px;
+}
+
+.intro h1 {
+  margin: 0 0 10px;
+  font-size: 2rem;
+}
+
+.intro p {
+  margin: 0;
+  max-width: 900px;
+  line-height: 1.5;
+  color: black;
+  font-size: 1.12rem;
+}
+
+
+.chart-meta p {
+    font-size: 1.12rem;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.summary-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.summary-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+  color: #000000;
+}
+
+.summary-card p {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ec0d0d;
+}
+
+.chart-card,
+.notes {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.chart-meta h2 {
+  margin: 0 0 8px;
+}
+
+.chart-meta p {
+  margin: 0 0 14px;
+  color: #4b5563;
+}
+
+#chart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.axis-label {
+  font-size: 1.5rem;
+  fill: black;
+}
+
+.country-label {
+  font-size: 1.2rem;
+  fill: #111827;
+}
+
+.value-label {
+  font-size: 12px;
+  fill: #374151;
+}
+
+.gap-label {
+    /*  svg.append("text")
+    .attr("x", width - margin.right + 20)
+    .attr("y", margin.top) // Positioned just above the first row
+    .attr("fill", "#b91c1c")
+    .attr("font-size", "24px")
+    .attr("font-weight", "bold")
+    .style("text-transform", "uppercase")
+    .text("Men die..."); */
+    
+  font-size: 18px;
+  fill: #ec0d0d;
+  font-weight: 600;
+}
+
+.legend {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+}
+
+.notes h3 {
+  margin-top: 0;
+}
+
+.notes ul {
+  line-height: 1.6;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: rgba(17, 24, 39, 0.95);
+  color: white;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  opacity: 0;
+  max-width: 260px;
+}
+
+.hat-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111827;
+  padding: 14px 24px;
+}
+
+.nav-center a {
+  color: #e5e7eb;
+  text-decoration: none;
+  margin-right: 18px;
+  font-weight: 600;
+}
+
+.nav-center a.active {
+  color: white;
+  border-bottom: 2px solid white;
+  padding-bottom: 3px;
+}
+
+.nav-right button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #242528;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.chart-card {
+  overflow-x: auto;
+}
+
+#chart {
+  overflow-x: auto;
+}
+
+#chart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
