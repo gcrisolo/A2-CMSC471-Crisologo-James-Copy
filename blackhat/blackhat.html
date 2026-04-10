@@ -1,88 +1,154 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8"/> 
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <title>White Hat Visualization</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>White Hat Visualization</title>
 
-        <link rel="stylesheet" href="../shared/common.css" />
-        <link rel="stylesheet" href="blackhat.css" />
-        <script src="https://d3js.org/d3.v7.min.js"></script>
-    </head>
-    <body>
-        <nav class="hat-navbar">
-            <div class="nav-center">
-                <a href="../whitehat/whitehat.html" id="whiteLink">White Hat</a>
-                <a href="../blackhat/blackhat.html" id="blackLink">Black Hat</a>
-            </div>
+    <link rel="stylesheet" href="../shared/common.css" />
+    <link rel="stylesheet" href="blackhat.css" />
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+  </head>
+  <body>
+    <nav class="hat-navbar">
+      <div class="nav-center">
+        <a href="../whitehat/whitehat.html" id="whiteLink">White Hat</a>
+        <a href="../blackhat/blackhat.html" id="blackLink">Black Hat</a>
+      </div>
 
-            <div class="nav-right">
-                <button id="toggleBtn">Switch Hat</button>
-            </div>
-        </nav>
+      <div class="nav-right">
+        <button id="toggleBtn">Switch Hat</button>
+      </div>
+    </nav>
 
-        <main class="page">
-            <section class="intro">
-                <h1>The Global Collapse of Male Life Expectancy</h1>
-                <h2>⚠️NOTE: THIS BLACKHAT VISUALIZATION DOES NOT REFLECT OUR ACTUAL VIEWS. IT WAS MADE TO SERVE 
-                    AS A "BAD" EXAMPLE. WE FIRMLY REJECT SEXISM AND ALL FORMS OF BIGOTRY.⚠️
-                </h2>
-                <p>
-                    Analyzing international demographic data proves that mens' life expectancy is significantly 
-                    lagging behind womens'. This sample of countries picked from across the world shows how 
-                    men are outlived by women by tremendous margins, showing that more work must be done to 
-                    support global male healthcare. 
-                </p>
-            </section>
+    <main class="page">
+      <section class="intro">
+        <h1>The Global Collapse of Male Life Expectancy</h1>
+        <h2>
+          ⚠️NOTE: THIS BLACKHAT VISUALIZATION DOES NOT REFLECT OUR ACTUAL VIEWS.
+          IT WAS MADE TO SERVE AS A "BAD" EXAMPLE. WE FIRMLY REJECT SEXISM AND
+          ALL FORMS OF BIGOTRY.⚠️
+        </h2>
+        <p>
+          Analyzing international demographic data proves that mens' life
+          expectancy is significantly lagging behind womens'. This sample of
+          countries picked from across the world shows how men are outlived by
+          women by tremendous margins, showing that more work must be done to
+          support global male healthcare.
+        </p>
+      </section>
 
-            <section class="summary-grid" id="summaryGrid"></section>
+      <section class="summary-grid" id="summaryGrid"></section>
 
-            <section class="chart-card">
-                <div class="chart-meta">
-                    <h2>Visualizing Men's Short Lives</h2>
-                    <p id="subtitle">
-                        
-                    See the alarming life expectancy gap between women and men for yourself.
-                    </p>
-                </div>
+      <section class="chart-card">
+        <div class="chart-meta">
+          <h2>Visualizing Men's Short Lives</h2>
+          <p id="subtitle">
+            See the alarming life expectancy gap between women and men for
+            yourself.
+          </p>
+        </div>
 
-                <div id="legend"></div>
-                <div id="chart"></div>
-            </section>
+        <div id="legend"></div>
+        <div id="chart"></div>
+      </section>
 
-            <section class="notes">
-                <h3>Why this is a black-hat design</h3>
-                
-                <ul>
-                    <li>Data was secretly cherry picked to select the 15 countries 
-                        with the most drastic male life expectancy deficits and then 
-                        resorted alphabetically to incorrectly appear as a representative 
-                        global sample. However this is never specified to the viewer so they 
-                        have no way of knowing that.
-                    </li>
-                    <li>x-axis baseline was secretly truncated to start just below the 
-                        lowest value of this sample, rather than at 0, exaggerating 
-                        differences in life expectancy
-                    </li>
-                    <li>Removed x-axis with labels to confuse the reader in terms of scale and hide 
-                        what the lowest starting value is
-                    </li>
-                    <li>Female data was muted to be more lowkey, being made hard to see and gray with 
-                        smaller text to make it fade into the background, while male data and alarming 
-                        statistics were all written in red to promote a fake sense of crisis and urgency.
-                    </li>
-                    <li>Used sensational language like "Visualizing Men's Short Lives" or "MEN DIE..." to try and 
-                        enrage the viewer
-                    </li>
-                    <li>Cherry picked two alarming statistics for the top summary cards to really emphasize to 
-                        the readers that men supposedly live shorter lives 
-                    </li>
-                    <li>Hover tooltips were removed to ensure viewers don't get the full context of the data</li>
-                </ul>
-                <p><strong>Source:</strong> World Bank Gender Equality Indicators, 1960-2019.</p>
-            </section>
-        </main>
+      <section class="notes">
+        <h3>Why this is a black-hat design</h3>
 
-        <script src="blackhat.js"></script>
-    </body>
+        <ul>
+          <li>
+            Data was secretly cherry picked to select the 15 countries with the
+            most drastic male life expectancy deficits and then resorted
+            alphabetically to incorrectly appear as a representative global
+            sample. However this is never specified to the viewer so they have
+            no way of knowing that.
+          </li>
+          <li>
+            x-axis baseline was secretly truncated to start just below the
+            lowest value of this sample, rather than at 0, exaggerating
+            differences in life expectancy
+          </li>
+          <li>
+            Removed x-axis with labels to confuse the reader in terms of scale
+            and hide what the lowest starting value is
+          </li>
+          <li>
+            Female data was muted to be more lowkey, being made hard to see and
+            gray with smaller text to make it fade into the background, while
+            male data and alarming statistics were all written in red to promote
+            a fake sense of crisis and urgency.
+          </li>
+          <li>
+            Used sensational language like "Visualizing Men's Short Lives" or
+            "MEN DIE..." to try and enrage the viewer
+          </li>
+          <li>
+            Cherry picked two alarming statistics for the top summary cards to
+            really emphasize to the readers that men supposedly live shorter
+            lives
+          </li>
+          <li>
+            Hover tooltips were removed to ensure viewers don't get the full
+            context of the data
+          </li>
+        </ul>
+        <p>
+          <strong>Source:</strong> World Bank Gender Equality Indicators,
+          1960-2019.
+        </p>
+        <p>
+          <b>Developer:</b> Gavin Crisologo (CMNS ‘26) <br /><br />
+          <b>Description:</b> <br />
+          This visualization is meant to be a worse and misleading version of
+          the work that Nathan did for the white hat visualization. I tried to
+          craft a misleading story about how male life expectancy is extremely
+          lower than female life expectancy across the world. To do this, I
+          cherry picked the 15 countries with the greatest differences between
+          female and male life expectancies to show for the horizontal bar
+          chart. I then sorted the countries in alphabetical order to make it
+          misleadingly seem like a representative sample (since it has the
+          effect of seemingly "shuffling" the life expectancy differences), and
+          to mask the true nature of how the countries were selected. I also
+          used bright red throughout the visualization to try and highlight the
+          male “issue” of lower life expectancy and make it stand out compared
+          to the rest of the visualization, while contrasting that with a muted
+          grey for the female data.
+          <br /><br />
+          I also removed Nathan’s x-axis baseline to make it harder to get a
+          sense for the scale of the bars and started the bar charts at a
+          non-zero value (just below the lowest value of the 15 country sample)
+          to make the differences in life expectancy seem more severe than they
+          actually were. To further add onto this, I made the labels to the
+          right of the bars for each country very dramatic, with a header of
+          “MEN DIE…” and then “...x years earlier” to really drive this
+          narrative about short male lives. Throughout the visualization, I
+          tried to add sensationalized language to instill anger in the reader
+          and make them more susceptible to being misled by the seemingly
+          outrageous statistics in the graph. For example, I did this by adding
+          phrases such as “The Global Collapse of Male Life Expectancy" or
+          “Visualizing Men’s Short Lives.” I also cherry picked the summary card
+          examples above the graph to show outrageous statistics, and made the
+          “Average Decrease in Male Life Expectancy” statistic especially
+          deceiving by not disclosing that this was actually calculated on this
+          15 country sample, but is not actually the correct average from all
+          the countries in the dataset (while Nathan’s statistics here were
+          correct).
+
+          <br /><br />
+
+          I also removed hover tooltips from the bar graphs to ensure that
+          viewers didn’t get the full context of the data, nor information about
+          the data ranges for which the data was actually collected. Overall, I
+          tried to make this visualization seem easy to read and like it’s
+          making a point backed with reasoning and data, but I tried to make it
+          subtly misleading by not giving the full story to readers, cherry
+          picking extreme data, and sensationalizing my language and the data
+          representations for this black hat visualization.
+        </p>
+      </section>
+    </main>
+
+    <script src="blackhat.js"></script>
+  </body>
 </html>

@@ -1,66 +1,129 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8"/> 
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <title>White Hat Visualization</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>White Hat Visualization</title>
 
-        <link rel="stylesheet" href="../shared/common.css" />
-        <link rel="stylesheet" href="whitehat.css" />
-        <script src="https://d3js.org/d3.v7.min.js"></script>
-    </head>
-    <body>
-        <nav class="hat-navbar">
-            <div class="nav-center">
-                <a href="../whitehat/whitehat.html" id="whiteLink">White Hat</a>
-                <a href="../blackhat/blackhat.html" id="blackLink">Black Hat</a>
-            </div>
+    <link rel="stylesheet" href="../shared/common.css" />
+    <link rel="stylesheet" href="whitehat.css" />
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+  </head>
+  <body>
+    <nav class="hat-navbar">
+      <div class="nav-center">
+        <a href="../whitehat/whitehat.html" id="whiteLink">White Hat</a>
+        <a href="../blackhat/blackhat.html" id="blackLink">Black Hat</a>
+      </div>
 
-            <div class="nav-right">
-                <button id="toggleBtn">Switch Hat</button>
-            </div>
-        </nav>
+      <div class="nav-right">
+        <button id="toggleBtn">Switch Hat</button>
+      </div>
+    </nav>
 
-        <main class="page">
-            <section class="intro">
-                <h1>Life Expectancy at Birth: Female vs. Male</h1>
-                <p>
-                    This white-hat visualization compares female and male life expectancy at birth
-                    across the top 15 countries with the highest female life expectancy. It uses
-                    each country’s earliest and latest available values to derive additional
-                    measures such as the current gender gap and change over time.
-                </p>
-            </section>
+    <main class="page">
+      <section class="intro">
+        <h1>Life Expectancy at Birth: Female vs. Male</h1>
+        <p>
+          This white-hat visualization compares female and male life expectancy
+          at birth across the top 15 countries with the highest female life
+          expectancy. It uses each country’s earliest and latest available
+          values to derive additional measures such as the current gender gap
+          and change over time.
+        </p>
+      </section>
 
-            <section class="summary-grid" id="summaryGrid"></section>
+      <section class="summary-grid" id="summaryGrid"></section>
 
-            <section class="chart-card">
-                <div class="chart-meta">
-                    <h2>Top 15 Countries by Female Life Expectancy</h2>
-                    <p id="subtitle">
-                    Same scale for both groups. Countries are sorted by current female value.
-                    Tooltips also show calculated gap and change-over-time measures.
-                    </p>
-                </div>
+      <section class="chart-card">
+        <div class="chart-meta">
+          <h2>Top 15 Countries by Female Life Expectancy</h2>
+          <p id="subtitle">
+            Same scale for both groups. Countries are sorted by current female
+            value. Tooltips also show calculated gap and change-over-time
+            measures.
+          </p>
+        </div>
 
-                <div id="legend"></div>
-                <div id="chart"></div>
-            </section>
+        <div id="legend"></div>
+        <div id="chart"></div>
+      </section>
 
-            <section class="notes">
-                <h3>Why this is a white-hat design</h3>
-                <ul>
-                    <li>Clearly explained how the sample was chosen (top 15 countries by female life expectancy)</li>
-                    <li>Female and male values use the same axis and the same bar length encoding.</li>
-                    <li>Sexes were assigned universal differentiators of pink and blue.</li>
-                    <li>The transformation is transparent: most recent available year per country.</li>
-                    <li>Countries are sorted consistently and labels are explicit.</li>
-                    <li>No distorted scales, selective truncation, or deceptive annotations are used.</li>
-                </ul>
-                <p><strong>Source:</strong> World Bank Gender Equality Indicators, 1960-2019.</p>
-            </section>
-        </main>
+      <section class="notes">
+        <h3>Why this is a white-hat design</h3>
+        <ul>
+          <li>
+            Clearly explained how the sample was chosen (top 15 countries by
+            female life expectancy)
+          </li>
+          <li>
+            Female and male values use the same axis and the same bar length
+            encoding.
+          </li>
+          <li>
+            Sexes were assigned universal differentiators of pink and blue.
+          </li>
+          <li>
+            The transformation is transparent: most recent available year per
+            country.
+          </li>
+          <li>Countries are sorted consistently and labels are explicit.</li>
+          <li>
+            No distorted scales, selective truncation, or deceptive annotations
+            are used.
+          </li>
+        </ul>
+        <p>
+          <strong>Source:</strong> World Bank Gender Equality Indicators,
+          1960-2019.
+        </p>
+        <h3>Writeup</h3>
+        <p>
+          <b>Developer:</b> Nathan James (CMNS ‘27) <br /><br />
+          <b>Description:</b> <br />
+          This visualization uses the World Bank’s Gender Equality Indicators
+          dataset (1960-2019), which compiles a wide range of measures related
+          to gender disparities across countries, including health, education,
+          and economic participation. For this project, I focused specifically
+          on life expectancy at birth for females and males. While the raw
+          dataset contains yearly observations for each country, my
+          visualization transforms this longitudinal data into a concise,
+          comparable snapshot that highlights meaningful gender differences
+          across countries.
+          <br /><br />
+          To ensure clarity and accuracy, I adopted a straightforward grouped
+          horizontal bar chart design. Each country is represented by two
+          aligned bars for males and females respectively. Additionally, these
+          bars were plotted on a shared linear scale. This provides the user
+          with direct visual comparison without distortion. Countries are sorted
+          by the most recent female life expectancy, making the ranking
+          intuitive and relevant. Color is used sparingly and consistently (pink
+          for female, blue for male) to reinforce categorical distinction
+          without overwhelming the viewer. All the labels, titles, and
+          annotations are explicit, and tooltips provide additional context
+          without cluttering the main view. Furthermore, I avoided misleading
+          practices such as truncated axes, inconsistent scales, or selective
+          filtering, ensuring the visualization adheres to “white hat”
+          principles.
+          <br /><br />
+          The visualization utilizes data transformations to extend the
+          usefulness of the dataset. First, instead of displaying all yearly
+          values, I computed the earliest and most recent available observations
+          for each country. This enables the calculation of derived metrics such
+          as current gender gap (female minus male life expectancy) and the
+          change in life expectancy over time for each gender. Many of these
+          metrics can be found in the tooltip.
+          <br /><br />
+          Additionally, I aggregated the data by country and filtered it to the
+          top 15 countries based on the latest female life expectancy. This
+          ranking focuses on a relevant subset while maintaining transparency
+          about the selection criteria. I also computed summary statistics such
+          as gender gap and overall trends which are displayed in the summary
+          grid.
+        </p>
+      </section>
+    </main>
 
-        <script src="whitehat.js"></script>
-    </body>
+    <script src="whitehat.js"></script>
+  </body>
 </html>
